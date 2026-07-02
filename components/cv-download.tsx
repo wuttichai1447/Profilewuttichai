@@ -1,6 +1,5 @@
 'use client';
 
-import { useLanguage } from './language-context';
 import { Button } from '@/components/ui/button';
 import { Download } from 'lucide-react';
 
@@ -11,17 +10,8 @@ interface CVDownloadProps {
 }
 
 export function CVDownload({ variant = 'default', size = 'default', className }: CVDownloadProps) {
-  const { language } = useLanguage();
-
-  const getCVPath = () => {
-    return language === 'th' ? '/CV_Wuttichai.md' : '/CV_Wuttichai_EN.md';
-  };
-
-  const getCVFileName = () => {
-    return language === 'th' 
-      ? 'CV_Wuttichai_Jitphunpon_TH.md' 
-      : 'CV_Wuttichai_Jitphunpon_EN.md';
-  };
+  const cvPath = '/CV_Wuttichai.pdf';
+  const cvFileName = 'Wuttichai_CV_2026.pdf';
 
   return (
     <Button 
@@ -30,7 +20,7 @@ export function CVDownload({ variant = 'default', size = 'default', className }:
       className={className}
       asChild
     >
-      <a href={getCVPath()} download={getCVFileName()}>
+      <a href={cvPath} download={cvFileName}>
         <Download className="h-4 w-4 mr-2" />
         CV
       </a>
