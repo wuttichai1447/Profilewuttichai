@@ -1,306 +1,107 @@
-# CV - Wuttichai Jitphunpon
+# วุฒิชัย จิตรพูลผล (WUTTICHAI JITPHUNPON)
 
-## 📋 ข้อมูลส่วนตัว
-**ชื่อ:** วุฒิชัย จิตรพูลผล (Wuttichai Jitphunpon)  
-**ตำแหน่ง:** Full Stack Developer  
-**ประสบการณ์:** นักพัฒนาซอฟต์แวร์ที่มีประสบการณ์ในการพัฒนาเว็บแอปพลิเคชันและเว็บไซต์  
-**สถานะ:** เปิดรับโอกาสใหม่  
+**Full Stack Developer** (React · Next.js · Nuxt · ASP.NET Core · PHP Laravel)
 
----
+โทร: 080-006-5609 | wuttichai14472@gmail.com | [profilewuttichai.vercel.app](https://profilewuttichai.vercel.app) | [github.com/wuttichai1447](https://github.com/wuttichai1447)
 
-## 🎯 สรุปประวัติส่วนตัว
-นักพัฒนา Full Stack ที่มีความเชี่ยวชาญในการสร้างเว็บแอปพลิเคชันที่แข็งแกร่งและขยายได้โดยใช้เทคโนโลยีที่ทันสมัย ความเชี่ยวชาญครอบคลุมทั้งการพัฒนา Frontend และ Backend ช่วยให้สามารถส่งมอบโซลูชันที่สมบูรณ์ได้
-
-มีความเชี่ยวชาญด้าน React ecosystem, ASP.NET framework และระบบฐานข้อมูลต่างๆ มีความหลงใหลในการเขียนโค้ดที่สะอาด บำรุงรักษาได้ และติดตามเทรนด์ใหม่ๆ ในอุตสาหกรรม
+200/44 ซอย 10 ทุ่งสองห้อง หลักสี่ กรุงเทพฯ 10210
 
 ---
 
-## 💼 ประสบการณ์การทำงาน
+## สรุปประวัติ
 
-### Full Stack Developer
-**บริษัท:** NEO ADVANCE TECHNOLOGY CO., LTD.  
-**ระยะเวลา:** ก.พ. 2568 - ปัจจุบัน  
-**ความรับผิดชอบ:**
-- พัฒนาเว็บแอปพลิเคชันที่ครอบคลุมโดยใช้ PHP stack ที่ทันสมัยร่วมกับ MySQL
-- ใช้งาน Google OAuth authentication, Stripe payment integration และ frontend ที่ตอบสนองด้วย HTML5, CSS3 และ vanilla JavaScript ES6+
-- สร้างระบบจัดการผู้ใช้พร้อม session handling และบริการอีเมลด้วย PHPMailer และ Gmail SMTP
-- **เทคโนโลยี:** PHP, Laravel, MySQL, HTML5, CSS3, JavaScript ES6+, Stripe API, Google OAuth, PHPMailer
-
-### Senior Full Stack Developer
-**บริษัท:** Systems Soft Consultants  
-**ระยะเวลา:** ก.ค. 2566 – 31 ม.ค. 2567  
-**ความรับผิดชอบ:**
-- นำการพัฒนาเว็บแอปพลิเคชันระดับองค์กรด้วย ASP.NET Core และ React
-- จัดการสถาปัตยกรรมฐานข้อมูลและการปรับปรุงประสิทธิภาพสำหรับแอปพลิเคชันที่มีผู้ใช้งานจำนวนมาก
-- **เทคโนโลยี:** ASP.NET Core, React, SQL Server, Azure, TypeScript
-
-### Frontend Developer (Outsource)
-**บริษัท:** LINK FLOW COMPANY LIMITED  
-**ระยะเวลา:** ก.พ. 2566 - มิ.ย. 2566  
-**ความรับผิดชอบ:**
-- ทำงาน Outsource ที่บริษัท โทรคมนาคมแห่งชาติ (แจ้งวัฒนะ, หลักสี่)
-- พัฒนาแอปพลิเคชันส่วนหน้าโดยใช้เฟรมเวิร์ก Next.js และ React.js สำหรับส่วนประกอบเว็บไซต์ที่มองเห็นได้จากสาธารณะ
-- **เทคโนโลยี:** Next.js, React.js, JavaScript, HTML5, CSS3
-
-### Web Developer
-**บริษัท:** sortgaming  
-**ระยะเวลา:** ม.ค. 2565 – ธ.ค. 2565  
-**ความรับผิดชอบ:**
-- พัฒนาโซลูชันเว็บแบบกำหนดเองและธีม WordPress
-- ร่วมมือกับทีมออกแบบเพื่อสร้างอินเทอร์เฟซที่ตอบสนองและใช้งานง่าย
-- **เทคโนโลยี:** WordPress, PHP, JavaScript, MySQL, CSS3
-
-### Computer Business Instructor
-**บริษัท:** วิทยาลัยเทคโนโลยีและบริหารธุรกิจพรรณา  
-**ระยะเวลา:** ม.ค. 2563 - ธ.ค. 2564  
-**ความรับผิดชอบ:**
-- สอนวิชาคอมพิวเตอร์ธุรกิจและจัดการระบบเครือข่าย
-- รับผิดชอบการบำรุงรักษาและแก้ไขปัญหาอุปกรณ์คอมพิวเตอร์
-- ให้การสนับสนุนทางเทคนิคและการฝึกอบรมสำหรับนักศึกษาและบุคลากร
-- **เทคโนโลยี:** ระบบคอมพิวเตอร์, การจัดการเครือข่าย, การบำรุงรักษาฮาร์ดแวร์, การสนับสนุนทางเทคนิค, เทคโนโลยีการศึกษา
-
-### Web Developer (Internship)
-**บริษัท:** SeedSoft  
-**ระยะเวลา:** ตุลาคม 2561 - กุมภาพันธ์ 2562  
-**ความรับผิดชอบ:**
-- พัฒนาเว็บไซต์ที่ต้องใช้ทักษะที่แข็งแกร่งเพื่อช่วยพัฒนาทั้งส่วนหน้าและส่วนหลัง
-- เสร็จสิ้นโปรแกรมสหกิจศึกษาโดยเน้นการพัฒนาเว็บแบบ Full-stack ด้วยเฟรมเวิร์ก CodeIgniter
-- **เทคโนโลยี:** CodeIgniter, HTML, CSS, JavaScript, PHP, MySQL
+นักพัฒนา Full Stack ประสบการณ์กว่า 5 ปี ในการพัฒนาเว็บแอปพลิเคชันที่พร้อมใช้งานจริง ทั้งฝั่ง Frontend และ Backend เชี่ยวชาญ React/Next.js, Vue/Nuxt 3–4, ASP.NET Core และ PHP Laravel มีประสบการณ์ส่งมอบระบบที่สำคัญต่อธุรกิจ เช่น ระบบคลังสินค้า ระบบจอง และแพลตฟอร์ม workflow automation รวมถึง n8n automation, OAuth/Stripe และ real-time ด้วย SignalR
 
 ---
 
-## 🛠️ ทักษะทางเทคนิค
+## ทักษะ
 
-### 💻 การพัฒนา Frontend
-- **HTML5 & CSS3** - การเขียนโครงสร้างและสไตล์เว็บแบบมาตรฐาน
-- **JavaScript (ES6+)** - การเขียนโปรแกรมแบบโมเดิร์นและการจัดการ DOM
-- **TypeScript** - การพัฒนาแบบ Type-safe และเพิ่มประสิทธิภาพ IDE
-- **React.js** - การพัฒนา UI แบบ Component และการจัดการ State
-- **Next.js** - Server-side rendering และการสร้าง Static Site
-- **Tailwind CSS** - CSS Framework แบบ Utility-first สำหรับการออกแบบที่รวดเร็ว
-- **Material-UI (MUI)** - Component Library สำหรับ React ที่มี Design ที่สม่ำเสมอ
-- **Bootstrap** - CSS Framework สำหรับการออกแบบที่รองรับทุกอุปกรณ์
-- **Responsive Design** - การออกแบบที่รองรับทุกอุปกรณ์และประสบการณ์ผู้ใช้
+**Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, TailwindCSS, Bootstrap, Material-UI (MUI), Responsive Design
 
-### ⚙️ การพัฒนา Backend
-- **PHP** - การเขียนโปรแกรมฝั่ง Server และพัฒนาเว็บแอปพลิเคชัน
-- **C#** - การเขียนโปรแกรมแบบ Object-oriented สำหรับ .NET
-- **ASP.NET Core** - Framework สำหรับสร้าง API และเว็บแอปพลิเคชัน
-- **RESTful APIs** - การออกแบบ API Pattern และ HTTP Methods
-- **MVC Architecture** - การแยกความรับผิดชอบและโค้ดที่บำรุงรักษาได้
-- **JWT Authentication** - ระบบยืนยันตัวตนแบบ Token ที่ปลอดภัย
-- **Session Management** - การจัดการสถานะผู้ใช้และความปลอดภัย
+**Backend:** Node.js, ASP.NET Core, C#, PHP, RESTful APIs, JWT, Strapi
 
-### 🌐 Frameworks และ Libraries
-- **Laravel** - PHP Framework ที่มี Syntax สวยงามและฟีเจอร์ครบครัน
-- **CodeIgniter** - PHP Framework น้ำหนักเบาสำหรับการพัฒนาที่รวดเร็ว
-- **React.js** - JavaScript Library สำหรับสร้าง User Interface
-- **Next.js** - React Framework ที่มี SSR และ Static Generation
-- **WordPress** - ระบบจัดการเนื้อหาและการพัฒนา Theme
+**Frameworks:** React.js, Next.js, Nuxt 3/4, Vue.js, Angular, Laravel, CodeIgniter, PrimeNG, WordPress
 
-### 🗄️ ฐานข้อมูลและการจัดการข้อมูล
-- **MySQL** - ระบบจัดการฐานข้อมูลแบบ Relational
-- **SQL Server** - ฐานข้อมูลระดับองค์กรของ Microsoft
-- **MariaDB** - ฐานข้อมูล Open Source ที่เข้ากันได้กับ MySQL
-- **Database Design** - การออกแบบ Schema และ Normalization
-- **Query Optimization** - การปรับปรุงประสิทธิภาพและ Indexing
-- **Data Modeling** - การสร้างความสัมพันธ์ของข้อมูลและโครงสร้างข้อมูล
-- **Entity Framework** - ORM สำหรับ .NET ในการจัดการฐานข้อมูล
+**Database:** MySQL, SQL Server, MongoDB
 
-### 🔧 เครื่องมือและสภาพแวดล้อมการพัฒนา
-- **Git** - ระบบควบคุมเวอร์ชันและการพัฒนาร่วมกัน
-- **Visual Studio** - สภาพแวดล้อมการพัฒนาที่ครบครัน
-- **VS Code** - โปรแกรมแก้ไขโค้ดที่เบาและมี Extensions
-- **Postman** - การทดสอบ API และการสร้างเอกสาร
-- **IIS** - การกำหนดค่าเว็บเซิร์ฟเวอร์และการ Deploy
-- **Docker** - การ Containerization และการ Deploy แอปพลิเคชัน
-- **Kubernetes** - การจัดการ Container และการขยายระบบ
+**Tools:** VS Code, Cursor, Git, Docker, Postman, DBeaver, Vercel
 
-### ☁️ Cloud และการ Deploy
-- **Microsoft Azure** - Cloud Computing และบริการ
-- **AWS** - Amazon Web Services Cloud Platform
-- **GCP** - Google Cloud Platform
-- **CI/CD** - Continuous Integration และ Deployment Pipelines
-- **PM2** - Process Manager สำหรับ Node.js ใน Production
-
-### 🔌 การเชื่อมต่อและบริการ Third-party
-- **Google OAuth** - ระบบยืนยันตัวตนและอนุญาตของ Google
-- **Stripe API** - การประมวลผลการชำระเงินและการจัดการ Subscription
-- **PHPMailer** - การส่งอีเมลและการกำหนดค่า SMTP
-- **SweetAlert2** - JavaScript Alerts และ Notifications ที่สวยงาม
-- **Flatpickr** - Date และ Time Picker Component
-- **Font Awesome** - Icon Library และ Web Fonts
+**Integrations:** Google OAuth, Stripe API, PHPMailer / Gmail SMTP, n8n Workflow Automation, SignalR, Chart.js
 
 ---
 
-## 🚀 โปรเจคที่โดดเด่น
+## ประสบการณ์การทำงาน
 
-### 1. Web App Scanner
-**ประเภท:** Web Applications  
-**เทคโนโลยี:** ASP.NET Core, SQL Server, Next.js, Material-UI  
-**ระยะเวลา:** 3 เดือน  
-**บทบาท:** Full Stack Developer  
-**คุณสมบัติ:**
-- ระบบติดตามสินค้าคงคลังแบบเรียลไทม์
-- ระบบยืนยันตัวตนผู้ใช้และการอนุญาต
-- การออกแบบที่ตอบสนองด้วย Material-UI
-- TypeScript สำหรับความปลอดภัยของข้อมูล
-- Server-side rendering ด้วย Next.js
-- การจัดการชุดข้อมูลขนาดใหญ่อย่างมีประสิทธิภาพ
+### Frontend Developer | บริษัท 724 มาร์เก็ต จำกัด (724 MARKET COMPANY LIMITED)
+**ม.ค. 2569 – ปัจจุบัน**
 
-### 2. Handheld
-**ประเภท:** Web Applications  
-**เทคโนโลยี:** ASP.NET Core, React, SQL Server, RESTful API, JavaScript, Bootstrap  
-**ระยะเวลา:** 3 เดือน  
-**บทบาท:** Full Stack Developer  
-**คุณสมบัติ:**
-- การสแกนบาร์โค้ดสำหรับการติดตามสินค้าคงคลัง
-- การอัปเดตสินค้าคงคลังแบบเรียลไทม์
-- ระบบจัดการใบเสร็จรับสินค้า
-- การรวม API สำหรับการซิงค์ข้อมูล
-- การออกแบบเว็บที่ตอบสนองสำหรับอุปกรณ์มือถือ
-- ความเข้ากันได้ข้ามเบราว์เซอร์
+- พัฒนาและดูแลแอปพลิเคชัน Frontend ด้วย Nuxt 3 และ Nuxt 4 พร้อม Nuxt UI component library
+- สร้าง UI component patterns ที่นำกลับมาใช้ได้ ผสานกับ backend PHP/WordPress
+- พัฒนา n8n workflow automation สำหรับกระบวนการภายในองค์กร
+- เชื่อมต่อ frontend modules กับ REST API และบริการ third-party
 
-### 3. E-TAX
-**ประเภท:** Web Applications  
-**เทคโนโลยี:** ASP.NET Core, React, SQL Server, Entity Framework, Bootstrap  
-**ระยะเวลา:** 2 เดือน  
-**บทบาท:** Full Stack Developer  
-**คุณสมบัติ:**
-- การคำนวณภาษีอัตโนมัติ
-- ระบบจัดการเอกสาร
-- การยื่นอิเล็กทรอนิกส์ที่ปลอดภัย
-- การสร้างแบบฟอร์มภาษี
-- การรวมการประมวลผลการชำระเงิน
-- การสร้างรายงานและการวิเคราะห์
+### Full Stack Developer | บริษัท นีโอ แอดวานซ์ เทคโนโลยี จำกัด (NEO ADVANCE TECHNOLOGY CO., LTD.)
+**ก.พ. 2568 – ม.ค. 2569**
 
-### 4. LUX Booking System
-**ประเภท:** Web Applications  
-**เทคโนโลยี:** HTML, CSS, JavaScript, PHP, MySQL  
-**ระยะเวลา:** 2 เดือน  
-**บทบาท:** Full Stack Developer  
-**คุณสมบัติ:**
-- ระบบจัดการผู้ใช้หลายระดับ
-- ระบบติดตามคำขอ
-- เวิร์กโฟลว์การมอบหมายงาน
-- ระบบแจ้งเตือน
-- การสร้างรายงาน
-- การควบคุมการเข้าถึงตามบทบาท
+- พัฒนาเว็บแอปพลิเคชันด้วย PHP/MySQL พร้อมระบบสิทธิ์การเข้าถึงหลายระดับ
+- ใช้งาน Google OAuth และ Stripe payment สำหรับฟีเจอร์ e-commerce
+- สร้างระบบจองและตรวจสอบความพร้อมแบบ real-time ด้วย Nuxt.js
+- สร้าง admin dashboard พร้อม data visualization แบบ real-time ด้วย Chart.js
+- เชื่อมต่อ PHPMailer และ Gmail SMTP สำหรับอีเมลแจ้งเตือนอัตโนมัติ
+- ปรับปรุงประสิทธิภาพฐานข้อมูลและ caching เพื่อเพิ่มความเร็ว query
+- ออกแบบและพัฒนา RESTful APIs รองรับ mobile และ third-party integrations
 
-### 5. Repair Reporting System with Laravel
-**ประเภท:** Web Applications  
-**เทคโนโลยี:** Laravel, PHP, MySQL  
-**ระยะเวลา:** 2 เดือน  
-**บทบาท:** Backend Developer  
-**คุณสมบัติ:**
-- การใช้งาน Laravel Framework
-- การพัฒนา RESTful API
-- ระบบ Migration ของฐานข้อมูล
-- ระบบยืนยันตัวตนและการอนุญาต
-- ฟังก์ชันการอัปโหลดไฟล์
-- Laravel Eloquent ORM
+### Full Stack Developer | SYSTEMS SOFT CONSULTANTS
+**ก.ค. 2566 – ม.ค. 2568**
 
-### 6. Web API Stock Products
-**ประเภท:** Web Applications  
-**เทคโนโลยี:** ASP.NET Core, SQL Server, JWT  
-**ระยะเวลา:** 1 เดือน  
-**บทบาท:** Backend Developer  
-**คุณสมบัติ:**
-- การพัฒนา RESTful API
-- การยืนยันตัวตนด้วย JWT
-- CRUD operations สำหรับสินค้า
-- การจัดการหมวดหมู่สินค้า
-- การติดตามสินค้าคงคลัง
-- ASP.NET Core Identity
+- พัฒนาและดูแลระบบจัดการสต็อก full-stack ด้วย Next.js (TypeScript) + MUI และ ASP.NET Core + SQL Server
+- รวบรวมความต้องการ พัฒนาเว็บแอป PHP/MySQL และ deploy ขึ้น production
+- สร้าง WordPress themes และ plugins ตามความต้องการลูกค้า
+- สร้างรายงานลูกค้าด้วย PHP และปรับปรุง SQL queries เพื่อประสิทธิภาพ
+- ทำงานร่วมกับทีมข้ามสายงานในการพัฒนา ทดสอบ และ deploy
+- ดูแลเอกสารระบบและ code repositories
 
-### 7. ONE ERP Website
-**ประเภท:** Websites  
-**เทคโนโลยี:** WordPress, PHP, MySQL, JavaScript, CSS3  
-**ระยะเวลา:** 1 เดือน  
-**บทบาท:** Frontend Developer  
-**คุณสมบัติ:**
-- ธีม WordPress แบบกำหนดเอง
-- ระบบจัดการเนื้อหา
-- การปรับปรุง SEO
-- การออกแบบที่ตอบสนอง
-- การรวมฟอร์มติดต่อ
+### Frontend Developer (สัญญาจ้าง) | บริษัท ลิงค์ โฟลว์ จำกัด (LINK FLOW COMPANY LIMITED)
+**ม.ค. 2566 – มิ.ย. 2566**
 
-### 8. Sortgaming & ESPORT Sortgaming
-**ประเภท:** Websites  
-**เทคโนโลยี:** WordPress, HTML, CSS, Bootstrap, JavaScript  
-**ระยะเวลา:** 2-3 เดือน  
-**บทบาท:** Frontend/Full Stack Developer  
-**คุณสมบัติ:**
-- เว็บไซต์ชุมชนเกม
-- ระบบจัดการทัวร์นาเมนต์
-- การรวมระบบสตรีมมิ่ง
-- ระบบจัดการทีม
-- ระบบจัดตารางการแข่งขัน
+- พัฒนา frontend สำหรับผู้ใช้ทั่วไปด้วย Next.js, React.js และ Angular ให้บริษัทโทรคมนาคมแห่งชาติ
+- สร้าง Angular Sakai PrimeNG components สำหรับระบบองค์กรภายใน
+- ทำงานร่วมกับทีม backend ในการเชื่อมต่อ RESTful API
+- ตรวจสอบความเข้ากันได้ข้าม browser, responsive design และคุณภาพโค้ด
 
-### 9. LUX Thai Massage & Lalanta Camping and Cafe
-**ประเภท:** Websites  
-**เทคโนโลยี:** WordPress, HTML, CSS, JavaScript  
-**ระยะเวลา:** 1 เดือน  
-**บทบาท:** Frontend Developer  
-**คุณสมบัติ:**
-- เว็บไซต์ธุรกิจ
-- ระบบจอง
-- แกลเลอรี่รูปภาพ
-- ข้อมูลการติดต่อ
-- การปรับปรุง SEO ในท้องถิ่น
+### Web Developer | SORTGAMING
+**ม.ค. 2565 – ธ.ค. 2565**
+
+- พัฒนา WordPress themes และ plugins สำหรับแพลตฟอร์มชุมชนเกม
+- สร้างฟีเจอร์ชุมชน: ฟอรัม โปรไฟล์ผู้ใช้ และการจัดการเนื้อหา
+- เชื่อมต่อ third-party APIs สำหรับข้อมูลเกมและ social media
+- ปรับปรุงประสิทธิภาพเว็บไซต์ด้วย database tuning และ caching
+
+### อาจารย์สอนวิชาคอมพิวเตอร์ธุรกิจ | วิทยาลัยเทคโนโลยีและบริหารธุรกิจพรรณา (PHANNA BUSINESS ADMINISTRATION TECHNOLOGY COLLEGE)
+**ม.ค. 2563 – ธ.ค. 2564**
+
+- สอนพื้นฐานการเขียนโปรแกรม การจัดการฐานข้อมูล และแอปพลิเคชันธุรกิจ
+- ดูแลเครือข่าย LAN บัญชีผู้ใช้ และมาตรการความปลอดภัยของสถาบัน
+- ดูแลห้องปฏิบัติการคอมพิวเตอร์ พร้อมซอฟต์แวร์ ฮาร์ดแวร์ และการสนับสนุนทางเทคนิค
+
+### Web Developer (ฝึกงาน) | SEEDSOFT
+**ต.ค. 2561 – ก.พ. 2562**
+
+- พัฒนาเว็บไซต์ full-stack ด้วย CodeIgniter ในโครงการสหกิจศึกษา
+- ได้รับประสบการณ์จริงทั้ง frontend UI และ backend PHP
 
 ---
 
-## 📚 การศึกษา
+## การศึกษา
 
-### ปริญญาตรีสาขาวิทยาการคอมพิวเตอร์
-**สถาบัน:** [ชื่อมหาวิทยาลัย]  
-**ระยะเวลา:** [ปี] - [ปี]  
-**สาขา:** วิศวกรรมซอฟต์แวร์, การพัฒนาเว็บ, ระบบฐานข้อมูล
+### ปริญญาตรี เทคโนโลยีบัณฑิต — วิศวกรรมคอมพิวเตอร์
+**มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตสกลนคร**  
+2559 – 2562
 
-### ใบรับรอง
-- **Microsoft Certified: Azure Fundamentals** (AZ-900)
-- **Google Cloud Platform Fundamentals** (GCP)
-- **React Developer Certification**
-- **PHP Laravel Framework Certification**
-
-### การฝึกอบรมเพิ่มเติม
-- **Full Stack Web Development Bootcamp**
-- **Agile Development Methodology**
-- **Database Design and Optimization**
+### ประกาศนียบัตรวิชาชีพ — คอมพิวเตอร์ธุรกิจ
+**วิทยาลัยเทคโนโลยีพาณิชย์พังโคน**  
+2557 – 2559
 
 ---
 
-## 🌐 ข้อมูลการติดต่อ
-- **Email:** wuttichai14472@gmail.com
-- **GitHub:** https://github.com/wuttichai1447
-- **LinkedIn:** https://www.linkedin.com/in/%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%8A%E0%B8%B1%E0%B8%A2-%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%9E%E0%B8%B9%E0%B8%A5%E0%B8%9C%E0%B8%A5-2058541a6/?originalSubdomain=th
-- **Portfolio:** https://profilewuttichai.vercel.app/
-- **โทรศัพท์:** 0800065609
-- **ที่อยู่:** 200 Soi 10, Thung Song Hong, Lak Si, Bangkok 10210, Thailand
-
----
-
-## 💡 จุดเด่น
-- มีประสบการณ์ในการพัฒนา Full Stack ที่หลากหลาย
-- เชี่ยวชาญในเทคโนโลยีสมัยใหม่ เช่น React, Next.js, ASP.NET Core, PHP, Laravel
-- สามารถทำงานได้ทั้ง Frontend และ Backend
-- มีประสบการณ์ในการจัดการฐานข้อมูลและ API
-- สามารถพัฒนาเว็บไซต์ WordPress ได้อย่างมืออาชีพ
-- มีทักษะในการแก้ไขปัญหาและการปรับปรุงประสิทธิภาพ
-- สามารถทำงานเป็นทีมและสื่อสารได้ดี
-- มีประสบการณ์ในการสอนและให้คำปรึกษาทางเทคนิค
-- มีทักษะในการจัดการระบบเครือข่ายและฮาร์ดแวร์
-
----
-
-## 🎯 เป้าหมายในอนาคต
-- พัฒนาทักษะในเทคโนโลยีใหม่ๆ เช่น AI/ML, Blockchain
-- เข้าร่วมโปรเจคที่ท้าทายและมีผลกระทบสูง
-- เป็นที่ปรึกษาทางเทคนิคให้กับทีมและองค์กร
-- พัฒนาผลงานในด้าน Open Source
-
----
-
-*CV นี้สร้างขึ้นจากการวิเคราะห์โปรเจคและข้อมูลที่มีอยู่ใน Portfolio Website*  
-*อัปเดตล่าสุด: มกราคม 2568*
+*อัปเดตล่าสุด: กรกฎาคม 2569*

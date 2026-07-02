@@ -14,13 +14,13 @@ export function CVDownload({ variant = 'default', size = 'default', className }:
   const { language } = useLanguage();
 
   const getCVPath = () => {
-    return language === 'th' ? '/CVwuttichai.pdf' : '/CVwuttichai.pdf';
+    return language === 'th' ? '/CV_Wuttichai.md' : '/CV_Wuttichai_EN.md';
   };
 
   const getCVFileName = () => {
     return language === 'th' 
-      ? 'CV_Wuttichai_Jitphunpon_TH.pdf' 
-      : 'CV_Wuttichai_Jitphunpon_EN.pdf';
+      ? 'CV_Wuttichai_Jitphunpon_TH.md' 
+      : 'CV_Wuttichai_Jitphunpon_EN.md';
   };
 
   return (
